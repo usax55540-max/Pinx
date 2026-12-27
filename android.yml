@@ -23,7 +23,7 @@ jobs:
       run: ./gradlew assembleDebug
 
     - name: Upload Artifact
-      # Ye v4 hai taaki error na aaye
+      # Ye v4 hai, jo ab valid hai
       uses: actions/upload-artifact@v4
       with:
         name: app-debug-apk
